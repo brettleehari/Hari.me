@@ -333,10 +333,14 @@
     },
     {
       "year": 2026,
-      "label": "Runner-Up at MIT Media Lab's NANDAHack, entered solo. Shipped 7 projects in 4 months. Book published. Dallas AI Meetup speaker.",
-      "description": "Runner-Up at NANDAHack, the Agentic AI Hackathon hosted by MIT Media Lab (June 13 to July 11), with '2036 Agentic Town - AI Constitution (Civil Ledger)'. Entered solo against 230+ submissions from 400+ builders who registered globally. Went in to exercise the full PM loop in one place, build it, package it, market the right problem, and make it runnable for a stranger, and to feel how time shrinks in the open source world. Shipped CricketMind (fine-tuned LLM on $5 compute), Visual Learning (context management), Smart-Review v2 (7-year arc from 2019 Marketplace app to full-stack rebuild), GraspRepo web dashboard, Arivu (a language model that runs entirely on the phone, iOS and Android), Metabolistic Storyteller (full-stack rewrite with causal discovery), TokenCalci (self-host vs neocloud TCO planner with a live price feed and a public API). Published 'Thinking in Analogies: A Generative AI Playbook' 2nd edition. Speaker at Dallas AI Meetup (April 9). This is what is available in the open. The enterprise work at Fujitsu, 6 Tier-1 deployments, EU AI Act compliance, and the internal AI platform, sits behind NDA. What you see here is the public portfolio of a builder who also leads products inside the enterprise.",
+      "label": "Runner-Up at MIT Media Lab's NANDAHack, entered solo. Shipped 7 projects in 4 months. Book published. Dallas AI Meetup speaker. Paper on arXiv.",
+      "description": "Runner-Up at NANDAHack, the Agentic AI Hackathon hosted by MIT Media Lab (June 13 to July 11), with '2036 Agentic Town - AI Constitution (Civil Ledger)'. Entered solo against 230+ submissions from 400+ builders who registered globally. Went in to exercise the full PM loop in one place, build it, package it, market the right problem, and make it runnable for a stranger, and to feel how time shrinks in the open source world. Shipped CricketMind (fine-tuned LLM on $5 compute), Visual Learning (context management), Smart-Review v2 (7-year arc from 2019 Marketplace app to full-stack rebuild), GraspRepo web dashboard, Arivu (a language model that runs entirely on the phone, iOS and Android), Metabolistic Storyteller (full-stack rewrite with causal discovery), TokenCalci (self-host vs neocloud TCO planner with a live price feed and a public API). Published 'Thinking in Analogies: A Generative AI Playbook' 2nd edition. Speaker at Dallas AI Meetup (April 9). This is what is available in the open. The enterprise work at Fujitsu, 6 Tier-1 deployments, EU AI Act compliance, and the internal AI platform, sits behind NDA. What you see here is the public portfolio of a builder who also leads products inside the enterprise. November: co-authored a reproducible study on arXiv, a practical validity test for log-periodic forecasts of network collapse.",
       "category": "product",
       "links": [
+        {
+          "label": "arXiv paper: validity test for network-collapse forecasts",
+          "url": "https://arxiv.org/abs/2611.34948"
+        },
         {
           "label": "Demo video",
           "url": "https://drive.google.com/file/d/1WYJdPxWeZHhjEex9RP4d-hAFaBdceF1T/view?usp=drive_link"
@@ -729,6 +733,22 @@
       "merged_prs": "6"
     },
     "papers": [
+      {
+        "title": "When Is Log-Periodic Power-Law Analysis Useful for Predicting Network Collapse? A Reproducible Study and a Practical Validity Test",
+        "venue": "arXiv",
+        "year": "2026",
+        "month": "November",
+        "arxiv_id": "2611.34948",
+        "authors": "Karthik Jeevanige, Solyman Ashrafi, Hariprasad Sudharshan",
+        "subjects": "Networking and Internet Architecture · Data Analysis, Statistics and Probability",
+        "featured": true,
+        "one_line_summary": "A good fit is not evidence. We show when a collapse forecast for a communication network is real, and give practitioners a test that tells the two apart.",
+        "takeaway": "LPPL analysis predicts the exact time a network will fail, but its curve is flexible enough to fit almost anything, so R-squared above 0.99 proves nothing. On a testbed with known ground truth and a second regime where collapse emerges from a queueing network, we show the method times genuine transitions to within a few steps 400 steps ahead, that fit quality alone cannot separate real signatures from ordinary trends, and that a combined validity test does: 100 percent true positives, zero false positives across five control families.",
+        "why": "This is the same question I keep asking of models and LLM judges: when is a confident output trustworthy, and what test tells you? Here it is answered with reproducible experiments, code and data generators included.",
+        "url": "https://arxiv.org/abs/2611.34948",
+        "pdf_url": "https://arxiv.org/pdf/2611.34948",
+        "citations": ""
+      },
       {
         "title": "Right at Diagnosis, Wrong at Action: Can Your Agent Manage a Live Network That Keeps Changing?",
         "venue": "OFC Demo Zone",

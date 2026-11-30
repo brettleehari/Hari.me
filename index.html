@@ -298,6 +298,18 @@
         .ghost-btn:hover { border-color: var(--accent); color: var(--accent); }
 
         /* Research */
+        .latest-paper { position: relative; background: linear-gradient(135deg, rgba(217,119,6,0.08), var(--card) 55%); border: 1px solid var(--amber-border); border-radius: var(--radius); padding: 28px 30px; margin-bottom: 24px; }
+        .latest-paper::before { content: 'NEW'; position: absolute; top: 18px; right: 20px; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--accent-fg); background: var(--accent); padding: 4px 9px; border-radius: 999px; }
+        .lp-kicker { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 10px; }
+        .latest-paper h3 { font-family: var(--display); font-size: clamp(20px, 2.2vw, 26px); line-height: 1.25; max-width: 32ch; margin: 0 0 8px; }
+        .latest-paper h3 a { color: var(--fg); } .latest-paper h3 a:hover { color: var(--accent); }
+        .lp-authors { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+        .lp-lead { font-family: var(--display); font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--fg); max-width: 48ch; margin-bottom: 12px; }
+        .lp-body { font-size: 14.5px; line-height: 1.7; color: var(--fg-2); max-width: 70ch; }
+        .lp-why { font-size: 14.5px; line-height: 1.7; color: var(--fg-2); max-width: 70ch; margin-top: 12px; }
+        .lp-why b { color: var(--fg); }
+        .lp-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 18px; }
+        .lp-subj { font-size: 12px; color: var(--muted); }
         .bg-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; margin-bottom: 24px; }
         .bg-card p { font-size: 15px; line-height: 1.75; color: var(--fg-2); }
         .bg-card .insight { margin-top: 12px; font-style: italic; color: var(--muted); font-size: 14px; }
@@ -537,10 +549,11 @@
 
         // Proof strip
         const st = d.research.stats;
+        const latest = (d.research.papers||[]).find(x => x.featured && x.url);
         const llama = (d.open_source || []).find(o => /llamaindex/i.test(o.project));
         const tiles = [
             {v:'Patents', go:true, l:'Granted. Read them on Google Scholar', h:SCHOLAR},
-            {v:'Research', go:true, l:'Papers and citations on ResearchGate', h: rg ? rg.url : SCHOLAR},
+            latest ? {v:'Research', go:true, l:`Latest paper on arXiv, ${latest.month ? latest.month + ' ' : ''}${latest.year}`, h: latest.url} : {v:'Research', go:true, l:'Papers and citations on ResearchGate', h: rg ? rg.url : SCHOLAR},
             award ? {v:award.placement, l:`MIT NANDAHack, solo, of 230+`, h:award.url} : {v:'Papers', go:true, l:'Published work on Google Scholar', h:SCHOLAR},
             {v:'LlamaIndex', go:true, l:'Open-source contribution. Merged PR in core RAG loading', h: llama ? llama.url : (gh ? gh.url : '#')},
         ];
@@ -788,9 +801,18 @@
         // Research
         const fwHtml = d.research.frameworks_created.map(f=>`<div class="fw-item"><h4>${esc(f.name)}</h4><p>${esc(f.description)}</p></div>`).join('');
         const patHtml = d.research.patents.filter(p=>p.title).map(p=>`<div class="fw-item"><h4>${esc(p.title)}</h4><p>${p.year_granted ? 'Granted ' + esc(p.year_granted) : 'Filed' + (p.year_filed ? ' ' + esc(p.year_filed) : '')}. ${esc(p.one_line_summary)}</p></div>`).join('');
-        const paperHtml = d.research.papers.filter(p=>p.title && p.one_line_summary).map(p=>`<div class="fw-item"><h4>${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noreferrer">${esc(p.title)}</a>` : esc(p.title)}</h4><p>${[p.venue,p.year].filter(Boolean).map(esc).join(' &middot; ')}${p.venue||p.year ? '. ' : ''}${esc(p.one_line_summary)}</p></div>`).join('');
+        const paperHtml = d.research.papers.filter(p=>p.title && p.one_line_summary && !p.featured).map(p=>`<div class="fw-item"><h4>${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noreferrer">${esc(p.title)}</a>` : esc(p.title)}</h4><p>${[p.venue,p.year].filter(Boolean).map(esc).join(' &middot; ')}${p.venue||p.year ? '. ' : ''}${esc(p.one_line_summary)}</p></div>`).join('');
         document.getElementById('background').innerHTML = `
             ${sh('Research','Research, Patents, and Platform Work')}
+            ${latest ? `<div class="latest-paper">
+                <p class="lp-kicker">Latest paper &middot; ${esc(latest.venue)}${latest.arxiv_id ? ' ' + esc(latest.arxiv_id) : ''} &middot; ${latest.month ? esc(latest.month) + ' ' : ''}${esc(latest.year)}</p>
+                <h3><a href="${esc(latest.url)}" target="_blank" rel="noreferrer">${esc(latest.title)}</a></h3>
+                <p class="lp-authors">${esc(latest.authors||'')}</p>
+                <p class="lp-lead">${esc(latest.one_line_summary)}</p>
+                ${latest.takeaway ? `<p class="lp-body">${esc(latest.takeaway)}</p>` : ''}
+                ${latest.why ? `<p class="lp-why"><b>Why it is on this page.</b> ${esc(latest.why)}</p>` : ''}
+                <div class="lp-links"><a class="pill" href="${esc(latest.url)}" target="_blank" rel="noreferrer">Abstract</a>${latest.pdf_url ? `<a class="pill" href="${esc(latest.pdf_url)}" target="_blank" rel="noreferrer">PDF</a>` : ''}${latest.subjects ? `<span class="lp-subj">${esc(latest.subjects)}</span>` : ''}</div>
+            </div>` : ''}
             <div class="bg-card">
                 <p>${esc(d.career_background.summary)}</p>
                 <p class="insight">${esc(d.career_background.key_insight)}</p>

@@ -29,6 +29,8 @@ Every external URL used in the portfolio (`index.html` + `data/portfolio.json`),
 
 | URL | Explanation |
 | --- | --- |
+| https://arxiv.org/abs/2611.34948 | Paper — When Is Log-Periodic Power-Law Analysis Useful for Predicting Network Collapse? (arXiv 2611.34948, Nov 2026, with Jeevanige and Ashrafi). Proof tile, latest-paper card, timeline |
+| https://arxiv.org/pdf/2611.34948 | Same paper, PDF |
 | https://www.researchgate.net/publication/391274585_The_Hidden_Cost_of_Early_Branching_A_Quantitative_Model_of_Complexity_Effort_and_Risk_in_Parallel_Development | Paper — The Hidden Cost of Early Branching (quantitative model of complexity/effort/risk in parallel development) |
 | https://www.researchgate.net/publication/401692947_Growing_Populations_Not_Growing_Selection_Birth-Cohort-Controlled_Anthropometric_Analysis_of_Elite_Cricket_Across_Five_Decades_1975-2026 | Paper — Growing Populations, Not Growing Selection (birth-cohort anthropometric analysis of elite cricket, 1975–2026) |
 | https://www.researchgate.net/publication/378006432_Synchronous_Forward_Propagation_of_Commits_in_N_parallel_Git_Branches | Paper — Synchronous Forward Propagation of Commits in N Parallel Git Branches |
