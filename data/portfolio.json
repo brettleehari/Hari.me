@@ -750,6 +750,16 @@
         "citations": ""
       },
       {
+        "title": "Nanda Town: Testing the Infrastructure for an Open Internet of AI Agents",
+        "venue": "1st IEEE Workshop on Networked AI Agents in a Decentralized Architecture (NANDA), IEEE TPS 2026, San Jose",
+        "year": "2026",
+        "month": "November",
+        "authors": "Vedh Krishnan, James Carnley, Sharath Chandra, Dhritiman Das, Umamaheswar Edara, Varuni H.K., Hari Prasad Sudharsan",
+        "one_line_summary": "An open-source sandbox for testing how independently operated AI agents discover, identify, trust, and coordinate with each other. Presented in the testbeds and network dynamics session.",
+        "url": "https://projectnanda.org/workshops/ieeetps26/",
+        "citations": ""
+      },
+      {
         "title": "Right at Diagnosis, Wrong at Action: Can Your Agent Manage a Live Network That Keeps Changing?",
         "venue": "OFC Demo Zone",
         "year": "2026",
@@ -1328,5 +1338,42 @@
     "with": "Written with my daughter",
     "status": "In progress",
     "description": "It forces me to make AI and safety concepts explainable to the people most affected by them. If a ten-year-old cannot follow the idea, I do not understand it well enough yet."
-  }
+  },
+  "highlights": [
+    {
+      "tag": "Award",
+      "text": "Runner-Up, MIT Media Lab NANDAHack. Solo, out of 230+ entries.",
+      "url": "https://www.media.mit.edu/posts/mit-media-lab-and-hcltech-host-nandahack-to-advance-agentic-ai-innovation/"
+    },
+    {
+      "tag": "arXiv",
+      "text": "New paper: when is a network-collapse forecast real? A practical validity test.",
+      "url": "https://arxiv.org/abs/2611.34948"
+    },
+    {
+      "tag": "IEEE",
+      "text": "Nanda Town paper at the 1st IEEE NANDA workshop, IEEE TPS 2026.",
+      "url": "https://projectnanda.org/workshops/ieeetps26/"
+    },
+    {
+      "tag": "Talk",
+      "text": "On stage at AI Engineer New York.",
+      "url": "https://www.youtube.com/watch?v=0JZy5AuuQzc&t=380s"
+    },
+    {
+      "tag": "Talk",
+      "text": "Main stage at GDG DevFest Chennai, IIT Madras.",
+      "url": "/Hari.me/talks/goldrush-in-california.html"
+    },
+    {
+      "tag": "Patents",
+      "text": "Three granted US patents in network protocol design.",
+      "url": "https://scholar.google.com/citations?hl=en&user=0ifJK1sAAAAJ"
+    },
+    {
+      "tag": "App",
+      "text": "Arivu: a language model that runs entirely on your phone.",
+      "url": "https://brettleehari.github.io/arivu/"
+    }
+  ]
 }

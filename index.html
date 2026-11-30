@@ -161,7 +161,20 @@
             .float-card { animation: none; }
             .float-track .float-card.dup { display: none; }
             .reach-card, .reach-card::before, .reach-icon { animation: none; transition: none; }
+            .ticker-track { animation: none; flex-wrap: wrap; width: auto; } .tk-item.dup { display: none; }
         }
+
+        /* Highlights ticker */
+        .ticker { overflow: hidden; border-bottom: 1px solid var(--border); background: var(--card); -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+        .ticker:empty { display: none; }
+        .ticker-track { display: flex; width: max-content; animation: tk-scroll var(--tk-dur, 60s) linear infinite; }
+        .ticker:hover .ticker-track, .ticker:focus-within .ticker-track { animation-play-state: paused; }
+        .tk-item { display: inline-flex; align-items: center; gap: 9px; padding: 9px 22px; font-size: 13px; color: var(--fg); white-space: nowrap; border-right: 1px dashed var(--border); text-decoration: none; }
+        .tk-item:hover { color: var(--accent); }
+        .tk-item:hover .tk-arrow { transform: translateX(3px); }
+        .tk-tag { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-fg); background: var(--accent); padding: 2px 7px; border-radius: 999px; }
+        .tk-arrow { color: var(--muted); transition: transform .2s; }
+        @keyframes tk-scroll { to { transform: translateX(-50%); } }
 
         /* Proof strip */
         .proof-strip {
@@ -457,7 +470,7 @@
 
         @media print {
             body { background: #fff; color: #111; }
-            header, footer, nav, .lane-tabs, .skip-link, .hero-links, .hero-cta, .lc-hint, .contact-actions, .orbit { display: none; }
+            header, footer, nav, .lane-tabs, .skip-link, .hero-links, .hero-cta, .lc-hint, .contact-actions, .orbit, .ticker { display: none; }
             .hero { grid-template-columns: 1fr; animation: none; }
             .hero-visual { --size: 180px; --photo: 164px; }
             .lane-panel { display: block !important; margin-bottom: 24px; }
@@ -473,6 +486,7 @@
         <div class="logo" id="site-name"></div>
         <nav id="nav-links"></nav>
     </div></header>
+    <div class="ticker" id="ticker" aria-label="Highlights"><div class="ticker-track" id="ticker-track"></div></div>
 
     <div class="wide">
         <section class="hero" id="hero-row"></section>
@@ -525,6 +539,13 @@
         const contactHref = d.person.email ? `mailto:${d.person.email}` : (li ? li.url : '#');
         const rg = d.profiles.find(p=>p.platform==='ResearchGate');
         const wheel = d.profiles.filter(p=>p.platform!=='Linktree');
+
+        // Highlights ticker
+        const hl = (d.highlights || []).filter(x => x.text && x.url);
+        const tkItem = (x, dup) => `<a class="tk-item${dup ? ' dup' : ''}" href="${esc(x.url)}"${x.url.startsWith('/') ? '' : ' target="_blank" rel="noreferrer"'}${dup ? ' aria-hidden="true" tabindex="-1"' : ''}>${x.tag ? `<span class="tk-tag">${esc(x.tag)}</span>` : ''}${esc(x.text)}<span class="tk-arrow">&rarr;</span></a>`;
+        const tk = document.getElementById('ticker-track');
+        if (hl.length) { tk.style.setProperty('--tk-dur', Math.max(40, hl.length * 9) + 's'); tk.innerHTML = hl.map(x => tkItem(x, false)).join('') + hl.map(x => tkItem(x, true)).join(''); }
+        else document.getElementById('ticker').remove();
 
         // Hero
         document.getElementById('hero-row').innerHTML = `
