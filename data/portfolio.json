@@ -1347,12 +1347,12 @@
     },
     {
       "tag": "arXiv",
-      "text": "New paper: when is a network-collapse forecast real? A practical validity test.",
+      "text": "AI safety in networks: when is a collapse forecast real? A practical validity test.",
       "url": "https://arxiv.org/abs/2611.34948"
     },
     {
-      "tag": "IEEE",
-      "text": "Nanda Town paper at the 1st IEEE NANDA workshop, IEEE TPS 2026.",
+      "tag": "IEEE TPS",
+      "text": "Agentic safety: Nanda Town, testing the infrastructure for an open internet of AI agents. IEEE TPS 2026.",
       "url": "https://projectnanda.org/workshops/ieeetps26/"
     },
     {
@@ -1364,16 +1364,6 @@
       "tag": "Talk",
       "text": "Main stage at GDG DevFest Chennai, IIT Madras.",
       "url": "/Hari.me/talks/goldrush-in-california.html"
-    },
-    {
-      "tag": "Patents",
-      "text": "Three granted US patents in network protocol design.",
-      "url": "https://scholar.google.com/citations?hl=en&user=0ifJK1sAAAAJ"
-    },
-    {
-      "tag": "App",
-      "text": "Arivu: a language model that runs entirely on your phone.",
-      "url": "https://brettleehari.github.io/arivu/"
     }
   ]
 }

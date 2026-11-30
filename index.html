@@ -168,7 +168,8 @@
         .ticker { overflow: hidden; border-bottom: 1px solid var(--border); background: var(--card); -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
         .ticker:empty { display: none; }
         .ticker-track { display: flex; width: max-content; animation: tk-scroll var(--tk-dur, 60s) linear infinite; }
-        .ticker:hover .ticker-track, .ticker:focus-within .ticker-track { animation-play-state: paused; }
+        .ticker:hover .ticker-track, .ticker:focus-within .ticker-track, .ticker.stopped .ticker-track { animation-play-state: paused; }
+        .ticker.stopped { cursor: pointer; }
         .tk-item { display: inline-flex; align-items: center; gap: 9px; padding: 9px 22px; font-size: 13px; color: var(--fg); white-space: nowrap; border-right: 1px dashed var(--border); text-decoration: none; }
         .tk-item:hover { color: var(--accent); }
         .tk-item:hover .tk-arrow { transform: translateX(3px); }
@@ -546,6 +547,14 @@
         const tk = document.getElementById('ticker-track');
         if (hl.length) { tk.style.setProperty('--tk-dur', Math.max(40, hl.length * 9) + 's'); tk.innerHTML = hl.map(x => tkItem(x, false)).join('') + hl.map(x => tkItem(x, true)).join(''); }
         else document.getElementById('ticker').remove();
+        if (hl.length) {
+            const tkWrap = document.getElementById('ticker');
+            tkWrap.addEventListener('click', e => {
+                if (e.target.closest('a')) tkWrap.classList.add('stopped');
+                else tkWrap.classList.toggle('stopped');
+            });
+            tkWrap.title = 'Click a highlight to open it. The strip stops once clicked; click the strip again to resume.';
+        }
 
         // Hero
         document.getElementById('hero-row').innerHTML = `
