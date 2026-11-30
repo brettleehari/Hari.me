@@ -1054,7 +1054,6 @@
       "event": "InfluxDays North America 2021",
       "date": "October 27, 2021",
       "topic": "Invited speaker. How we instrumented the developer platform and TAQi with InfluxDB 2.0 and used the metrics to drive ML-based engineering decisions.",
-      "url": "https://www.influxdays.com/speakers/hari-prasad-sudharshan/",
       "announcement_url": "https://www.influxdata.com/blog/see-you-in-october-influxdays-north-america-2021/",
       "tense": "past",
       "title": "ML-Based Data-Driven Software Development with InfluxDB 2.0",

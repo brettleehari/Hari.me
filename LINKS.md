@@ -112,9 +112,9 @@ Every external URL used in the portfolio (`index.html` + `data/portfolio.json`),
 | /Hari.me/talks/goldrush-in-california.html | GDG Chennai DevFest, IIT Madras — "Don't Build an AI Agent" (Gold Rush in California) slide deck (internal page) |
 | https://www.youtube.com/watch?v=0JZy5AuuQzc | AI Engineer New York talk, linked from the Gold Rush deck as the long version |
 | https://openrouter.ai | OpenRouter, the router example in the Gold Rush deck |
-| https://www.influxdays.com/speakers/hari-prasad-sudharshan/ | InfluxDays 2021 — speaker profile |
 | https://www.influxdata.com/blog/see-you-in-october-influxdays-north-america-2021/ | InfluxData blog — InfluxDays North America 2021 announcement |
 | https://www.slideshare.net/slideshow/hariprasad-sudharshan-fujitsu-network-communications-mlbased-datadriven-software-development-with-influxdb-20-influxdays-na-2021/250506963 | InfluxDays 2021 slides — "ML-Based Data-Driven Software Development with InfluxDB 2.0" (SlideShare) |
+| /Hari.me/assets/apple-touch-icon.png | iOS home-screen icon, 180px PNG rasterized from favicon.svg |
 | /Hari.me/assets/influxspeaking.jpeg | InfluxDays 2021 speaker card (internal image, Speaking section) |
 | /Hari.me/assets/awsspeaking.jpeg | AWS User Group DFW Sep 24 2026 talk poster (internal image, Speaking section) |
 | /Hari.me/assets/gdgspeaking.jpeg | GDG Chennai DevFest, IIT Madras, Oct 17 2026, main-stage photo (internal image, Speaking section) |
