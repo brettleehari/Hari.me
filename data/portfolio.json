@@ -1341,28 +1341,28 @@
   },
   "highlights": [
     {
-      "tag": "Award",
-      "text": "Runner-Up, MIT Media Lab NANDAHack. Solo, out of 230+ entries.",
+      "tag": "Runner-up",
+      "text": "I placed runner-up at MIT Media Lab’s NANDAHack, solo, against 230+ entries.",
       "url": "https://www.media.mit.edu/posts/mit-media-lab-and-hcltech-host-nandahack-to-advance-agentic-ai-innovation/"
     },
     {
-      "tag": "arXiv",
-      "text": "AI safety in networks: when is a collapse forecast real? A practical validity test.",
+      "tag": "Co-author",
+      "text": "I co-authored an AI-safety paper on when a network-collapse forecast is real. On arXiv.",
       "url": "https://arxiv.org/abs/2611.34948"
     },
     {
-      "tag": "IEEE TPS",
-      "text": "Agentic safety: Nanda Town, testing the infrastructure for an open internet of AI agents. IEEE TPS 2026.",
+      "tag": "Co-author",
+      "text": "I co-authored a paper on testing the infrastructure for an open internet of AI agents. IEEE TPS 2026.",
       "url": "https://projectnanda.org/workshops/ieeetps26/"
     },
     {
       "tag": "Speaker",
-      "text": "AIE NYC 2026 speaker. I Spent Two Years Building the Median.",
+      "text": "I spoke at AI Engineer New York: I Spent Two Years Building the Median.",
       "url": "https://www.youtube.com/watch?v=0JZy5AuuQzc&t=380s"
     },
     {
-      "tag": "Talk",
-      "text": "IIT GDG Chennai closing remarks. Don\u2019t build AI agents.",
+      "tag": "Closing talk",
+      "text": "I closed GDG DevFest Chennai at IIT Madras with Don’t Build AI Agents.",
       "url": "/Hari.me/talks/goldrush-in-california.html"
     }
   ]
