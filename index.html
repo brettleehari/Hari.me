@@ -1011,7 +1011,7 @@
             <h2>Building something in AI? Let&rsquo;s talk.</h2>
             <p class="contact-sub">Product, fine-tuning, agents, or the full stack around the model. If you have a real problem and want a builder in the room, I would like to hear about it.</p>
             <div class="contact-actions">
-                <a class="btn btn-accent" href="${esc(contactHref)}">${d.person.email ? 'Email me' : 'Message me on LinkedIn'}</a>
+                <a class="btn btn-accent" href="${esc(contactHref)}"${d.person.email ? '' : ' target="_blank" rel="noreferrer"'}>${d.person.email ? 'Email me' : 'Message me on LinkedIn'}</a>
                 ${li && d.person.email ? `<a class="btn" href="${esc(li.url)}" target="_blank" rel="noreferrer">Message me on LinkedIn</a>` : ''}
                 ${reach.length ? `<a class="btn" href="#reach-top">Instagram and YouTube are up top</a>` : ''}
             </div>`;

@@ -13,7 +13,6 @@
     "current_location": "Dallas, Texas",
     "years_in_tech": 20,
     "years_in_product": 12,
-    "email": "hariprasadsudharsan@gmail.com",
     "resume_url": "",
     "linktree": "https://linktr.ee/brettleehari",
     "reach": [
@@ -118,7 +117,7 @@
     },
     {
       "statement": "Quality is a platform problem, not a testing problem.",
-      "detail": "18 years of IDP taught me that quality is designed into systems, not inspected into products.",
+      "detail": "16 years of IDP taught me that quality is designed into systems, not inspected into products.",
       "featured": false
     },
     {
@@ -167,7 +166,7 @@
     {
       "year": 2011,
       "label": "Joined Fujitsu, Lead Networking Protocols",
-      "description": "Started the 14-year arc at Fujitsu. Protocol innovation leading to 3 US patents (G.8032, MSTP, loop prevention). Chennai to Tampa to Dallas. This is where the intrapreneur journey began: identifying whitespace inside the org, pitching for resources, building products from concept to deployment within the enterprise.",
+      "description": "Started the 16-year arc at Fujitsu. Protocol innovation leading to 3 US patents (G.8032, MSTP, loop prevention). Chennai to Tampa to Dallas. This is where the intrapreneur journey began: identifying whitespace inside the org, pitching for resources, building products from concept to deployment within the enterprise.",
       "category": "career",
       "links": [
         {
@@ -935,7 +934,7 @@
       "type": "series",
       "parts": 6,
       "platform": "Substack",
-      "summary": "How integration scars from 18 years of platform work led to understanding Model Context Protocol.",
+      "summary": "How integration scars from 16 years of platform work led to understanding Model Context Protocol.",
       "url": "",
       "date": ""
     },
@@ -1015,7 +1014,8 @@
     },
     {
       "event": "AI Engineer New York",
-      "date": "",
+      "date": "September 2026",
+      "venue": "New York City",
       "topic": "Stop building the 400th RAG: what the open-source clock taught me about speed and what to build instead.",
       "url": "https://www.youtube.com/watch?v=0JZy5AuuQzc&t=380s",
       "video_id": "0JZy5AuuQzc",
@@ -1119,7 +1119,7 @@
       },
       {
         "topic": "Model Context Protocol (MCP)",
-        "detail": "Deep-diving into how MCP solves the MxN integration problem I fought for 18 years. 6-part series on Substack. Built interactive learning tools for the protocol."
+        "detail": "Deep-diving into how MCP solves the MxN integration problem I fought for 16 years. 6-part series on Substack. Built interactive learning tools for the protocol."
       },
       {
         "topic": "Fine-Tuning at Low Cost",
@@ -1310,7 +1310,7 @@
     }
   ],
   "career_background": {
-    "summary": "18 years designing and managing Internal Developer Platforms at Fujitsu Network Communications. Integrated every tool in the SDLC pipeline: SCM, CI/CD, test automation, defect tracking. Built centralized test automation teams, created measurement frameworks, managed delivery pipelines for telecom network products.",
+    "summary": "Two decades in tech. Sixteen of them at Fujitsu Network Communications, designing and managing Internal Developer Platforms. Integrated every tool in the SDLC pipeline: SCM, CI/CD, test automation, defect tracking. Built centralized test automation teams, created measurement frameworks, managed delivery pipelines for telecom network products.",
     "key_insight": "Every integration problem I solved in IDP showed up again when AI arrived. The scars from building platforms became the foundation for building AI products.",
     "employer": "Fujitsu Network Communications",
     "domain": "Telecom / Optical Networking",
