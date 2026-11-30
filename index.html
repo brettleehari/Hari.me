@@ -592,9 +592,9 @@
         ).join('');
 
         // On stage, at a glance
-        const stageOrder = ['AI Engineer New York', 'GDG DevFest Chennai, IIT Madras', 'AWS User Group DFW', 'InfluxDays'];
+        const stageOrder = ['AIE NYC 2026', 'GDG DevFest Chennai, IIT Madras', 'AWS User Group DFW', 'InfluxDays'];
         const stage = d.speaking.filter(s => s.glance).map(s => ({ n: s.glance, h: s.video_id ? s.url : (s.slides_url || s.video_url || s.url || '#') })).sort((a,b)=>stageOrder.indexOf(a.n)-stageOrder.indexOf(b.n));
-        document.getElementById('glance').innerHTML = stage.length ? `<span class="glance-k">On stage</span>` + stage.map(s=>`<a href="${esc(s.h)}" target="_blank" rel="noreferrer">${esc(s.n)}</a>`).join('<span class="sep">&middot;</span>') : '';
+        document.getElementById('glance').innerHTML = stage.length ? `<span class="glance-k">Speaker at</span>` + stage.map(s=>`<a href="${esc(s.h)}" target="_blank" rel="noreferrer">${esc(s.n)}</a>`).join('<span class="sep">&middot;</span>') : '';
 
         // Featured work: Problem / Built / Result
         const featured = d.projects.filter(p=>p.pinned).sort((a,b)=>a.featured_order-b.featured_order).slice(0,4);
