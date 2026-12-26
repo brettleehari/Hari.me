@@ -121,6 +121,7 @@ Every external URL used in the portfolio (`index.html` + `data/portfolio.json`),
 | https://www.youtube.com/watch?v=0JZy5AuuQzc&t=380s | AI Engineer New York talk — "I Spent Two Years Building the Median" (video) |
 | https://i.ytimg.com/vi/0JZy5AuuQzc/hqdefault.jpg | YouTube thumbnail for the AI Engineer talk (poster image, built from `video_id`) |
 | https://www.linkedin.com/posts/gdgindia-gdgchennai-devfest-share-7516372293032488960-Exkr/ | GDG Chennai DevFest — "Opportunities in AI" talk announcement |
+| https://www.youtube.com/watch?v=Vl2F435T47c | GDG Chennai DevFest 2026 talk, full recording on GDG Chennai's channel (Watch pill, poster link, speaker line) |
 | https://www.youtube.com/watch?v=Kbtd8grrn6Y | GDG Chennai DevFest talk, one-minute Short on Hari's channel (Watch pill) |
 
 ---

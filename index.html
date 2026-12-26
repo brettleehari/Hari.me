@@ -926,16 +926,16 @@
         const isPoster = s => s.title && (s.url || s.image || s.video_id);
         const talkLinks = s => [
             s.video_id ? `<a href="${esc(s.url)}" target="_blank" rel="noreferrer">Watch</a>` : (s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noreferrer">${s.url.includes('linkedin.com') ? 'Event post' : 'Speaker page'}</a>` : ''),
-            s.video_url && !s.video_id ? `<a href="${esc(s.video_url)}" target="_blank" rel="noreferrer">Watch</a>` : '',
+            s.video_url ? `<a href="${esc(s.video_url)}" target="_blank" rel="noreferrer">${s.video_id ? 'One-minute cut' : 'Watch'}</a>` : '',
             s.slides_url ? `<a href="${esc(s.slides_url)}" target="_blank" rel="noreferrer">Slides</a>` : '',
             s.announcement_url ? `<a href="${esc(s.announcement_url)}" target="_blank" rel="noreferrer">Announcement</a>` : ''
         ].filter(Boolean);
         const posterHtml = talks.filter(isPoster).map(s => {
             const href = s.video_id ? s.url : (s.slides_url || s.url || s.announcement_url || '#');
-            const visual = s.video_id
-                ? `<img src="https://i.ytimg.com/vi/${esc(s.video_id)}/hqdefault.jpg" alt="${esc(s.title)}" loading="lazy">`
-                : s.image
+            const visual = s.image
                 ? `<img src="${esc(s.image)}" alt="${esc(s.image_alt || s.title)}" loading="lazy">`
+                : s.video_id
+                ? `<img src="https://i.ytimg.com/vi/${esc(s.video_id)}/hqdefault.jpg" alt="${esc(s.title)}" loading="lazy">`
                 : `<div class="talk-poster"><span class="big">AI</span><span class="sub">${esc(s.poster_line || s.title)}</span></div>`;
             const when = [s.date, s.venue].filter(Boolean).map(esc).join(' &middot; ');
             return `<article class="talk-card"><a class="talk-visual" href="${esc(href)}" target="_blank" rel="noreferrer">${visual}</a>
