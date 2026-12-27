@@ -109,7 +109,7 @@ Every external URL used in the portfolio (`index.html` + `data/portfolio.json`),
 | --- | --- |
 | https://dallas-ai.org | Dallas AI — community/organization |
 | /Hari.me/talks/aws-dfw-model-running-on-this.html | AWS User Group DFW — "I Have a Model Running on This" slide deck (internal page) |
-| /Hari.me/talks/goldrush-in-california.html | GDG Chennai DevFest, IIT Madras — "Don't Build an AI Agent" (Gold Rush in California) slide deck (internal page) |
+| /Hari.me/talks/goldrush-in-california.html | Google DevFest Chennai (GDG Chennai), IIT Madras — "Don't Build an AI Agent" (Gold Rush in California) slide deck (internal page) |
 | https://www.youtube.com/watch?v=0JZy5AuuQzc | AI Engineer New York talk, linked from the Gold Rush deck as the long version |
 | https://openrouter.ai | OpenRouter, the router example in the Gold Rush deck |
 | https://www.influxdata.com/blog/see-you-in-october-influxdays-north-america-2021/ | InfluxData blog — InfluxDays North America 2021 announcement |
@@ -117,12 +117,12 @@ Every external URL used in the portfolio (`index.html` + `data/portfolio.json`),
 | /Hari.me/assets/apple-touch-icon.png | iOS home-screen icon, 180px PNG rasterized from favicon.svg |
 | /Hari.me/assets/influxspeaking.jpeg | InfluxDays 2021 speaker card (internal image, Speaking section) |
 | /Hari.me/assets/awsspeaking.jpeg | AWS User Group DFW Sep 24 2026 talk poster (internal image, Speaking section) |
-| /Hari.me/assets/gdgspeaking.jpeg | GDG Chennai DevFest, IIT Madras, Oct 17 2026, main-stage photo (internal image, Speaking section) |
+| /Hari.me/assets/gdgspeaking.jpeg | Google DevFest Chennai (GDG Chennai), IIT Madras, Oct 17 2026, main-stage photo (internal image, Speaking section) |
 | https://www.youtube.com/watch?v=0JZy5AuuQzc&t=380s | AI Engineer New York talk — "I Spent Two Years Building the Median" (video) |
 | https://i.ytimg.com/vi/0JZy5AuuQzc/hqdefault.jpg | YouTube thumbnail for the AI Engineer talk (poster image, built from `video_id`) |
-| https://www.linkedin.com/posts/gdgindia-gdgchennai-devfest-share-7516372293032488960-Exkr/ | GDG Chennai DevFest — "Opportunities in AI" talk announcement |
-| https://www.youtube.com/watch?v=Vl2F435T47c | GDG Chennai DevFest 2026 talk, full recording on GDG Chennai's channel (Watch pill, poster link, speaker line) |
-| https://www.youtube.com/watch?v=Kbtd8grrn6Y | GDG Chennai DevFest talk, one-minute Short on Hari's channel (Watch pill) |
+| https://www.linkedin.com/posts/gdgindia-gdgchennai-devfest-share-7516372293032488960-Exkr/ | Google DevFest Chennai (GDG Chennai) — "Opportunities in AI" talk announcement |
+| https://www.youtube.com/watch?v=Vl2F435T47c | Google DevFest Chennai (GDG Chennai) 2026 talk, full recording on GDG Chennai's channel (Watch pill, poster link, speaker line) |
+| https://www.youtube.com/watch?v=Kbtd8grrn6Y | Google DevFest Chennai (GDG Chennai) talk, one-minute Short on Hari's channel (Watch pill) |
 
 ---
 

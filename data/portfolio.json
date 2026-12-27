@@ -34,7 +34,7 @@
         "platform": "YouTube",
         "handle": "@hariprasadsudharsan",
         "url": "https://www.youtube.com/@hariprasadsudharsan",
-        "blurb": "Talks and shorts. Start with the one-minute cut of the DevFest Chennai talk at IIT Madras.",
+        "blurb": "Talks and shorts. Start with the one-minute cut of the Google DevFest Chennai talk at IIT Madras.",
         "cta": "Watch"
       }
     ],
@@ -1001,7 +1001,7 @@
   },
   "speaking": [
     {
-      "event": "GDG Chennai · DevFest",
+      "event": "Google DevFest Chennai",
       "date": "October 17, 2026",
       "topic": "Opportunities in AI: personal observations on the culture of the gold rush in California. The short, sharp version of the AI Engineer talk, for the DevFest audience: the median, the sprinters, the three places to stand, and why the middle is still unnamed.",
       "url": "https://www.youtube.com/watch?v=Vl2F435T47c",
@@ -1014,8 +1014,8 @@
       "slides_url": "/Hari.me/talks/goldrush-in-california.html",
       "video_url": "https://www.youtube.com/watch?v=Kbtd8grrn6Y",
       "image": "/Hari.me/assets/gdgspeaking.jpeg",
-      "image_alt": "Hariprasad Sudharshan on the main stage at GDG Chennai DevFest, IIT Madras, mid-sentence with the \"same model, same problem, same tools\" slide behind him",
-      "glance": "GDG DevFest Chennai, IIT Madras"
+      "image_alt": "Hariprasad Sudharshan on the main stage at Google DevFest Chennai, IIT Madras, mid-sentence with the \"same model, same problem, same tools\" slide behind him",
+      "glance": "Google DevFest Chennai, IIT Madras"
     },
     {
       "event": "AI Engineer New York",
@@ -1363,7 +1363,7 @@
     },
     {
       "tag": "Closing talk",
-      "text": "I closed GDG DevFest Chennai at IIT Madras with Don’t Build AI Agents.",
+      "text": "I closed Google DevFest Chennai at IIT Madras with Don’t Build AI Agents.",
       "url": "/Hari.me/talks/goldrush-in-california.html"
     }
   ]
