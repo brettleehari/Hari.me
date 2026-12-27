@@ -333,7 +333,7 @@
     {
       "year": 2026,
       "label": "Runner-Up at MIT Media Lab's NANDAHack, entered solo. Shipped 7 projects in 4 months. Book published. Dallas AI Meetup speaker. Paper on arXiv.",
-      "description": "Runner-Up at NANDAHack, the Agentic AI Hackathon hosted by MIT Media Lab (June 13 to July 11), with '2036 Agentic Town - AI Constitution (Civil Ledger)'. Entered solo against 230+ submissions from 400+ builders who registered globally. Went in to exercise the full PM loop in one place, build it, package it, market the right problem, and make it runnable for a stranger, and to feel how time shrinks in the open source world. Shipped CricketMind (fine-tuned LLM on $5 compute), Visual Learning (context management), Smart-Review v2 (7-year arc from 2019 Marketplace app to full-stack rebuild), GraspRepo web dashboard, Arivu (a language model that runs entirely on the phone, iOS and Android), Metabolistic Storyteller (full-stack rewrite with causal discovery), TokenCalci (self-host vs neocloud TCO planner with a live price feed and a public API). Published 'Thinking in Analogies: A Generative AI Playbook' 2nd edition. Speaker at Dallas AI Meetup (April 9). This is what is available in the open. The enterprise work at Fujitsu, 6 Tier-1 deployments, EU AI Act compliance, and the internal AI platform, sits behind NDA. What you see here is the public portfolio of a builder who also leads products inside the enterprise. November: co-authored a reproducible study on arXiv, a practical validity test for log-periodic forecasts of network collapse.",
+      "description": "Runner-Up at NANDAHack, the Agentic AI Hackathon hosted by MIT Media Lab (June 13 to July 11), with '2036 Agentic Town - AI Constitution (Civil Ledger)'. Entered solo against 230+ submissions from 400+ builders who registered globally. Went in to exercise the full PM loop in one place, build it, package it, market the right problem, and make it runnable for a stranger, and to feel how time shrinks in the open source world. Shipped CricketMind (fine-tuned LLM on $5 compute), Visual Learning (context management), Smart-Review v2 (7-year arc from 2019 Marketplace app to full-stack rebuild), GraspRepo web dashboard, Arivu (a language model that runs entirely on the phone, iOS and Android), Metabolistic Storyteller (full-stack rewrite with causal discovery), TokenCalci (self-host vs neocloud TCO planner with a live price feed and a public API). Published 'Thinking in Analogies: A Generative AI Playbook' 2nd edition. Speaker at Dallas AI Meetup (April 9). This is what is available in the open. The enterprise work at Fujitsu, 6 Tier-1 deployments, EU AI Act compliance, and the internal AI platform, sits behind NDA. What you see here is the public portfolio of a builder who also leads products inside the enterprise. November: published a reproducible study on arXiv, a practical validity test for log-periodic forecasts of network collapse.",
       "category": "product",
       "links": [
         {
@@ -1347,13 +1347,13 @@
       "url": "https://www.media.mit.edu/posts/mit-media-lab-and-hcltech-host-nandahack-to-advance-agentic-ai-innovation/"
     },
     {
-      "tag": "Co-author",
-      "text": "I co-authored an AI-safety paper on when a network-collapse forecast is real. On arXiv.",
+      "tag": "Latest paper",
+      "text": "My latest research, on arXiv: when is a network-collapse forecast real? A practical AI-safety validity test.",
       "url": "https://arxiv.org/abs/2611.34948"
     },
     {
-      "tag": "Co-author",
-      "text": "I co-authored a paper on testing the infrastructure for an open internet of AI agents. IEEE TPS 2026.",
+      "tag": "IEEE paper",
+      "text": "My paper at IEEE TPS 2026: Nanda Town, testing the infrastructure for an open internet of AI agents.",
       "url": "https://projectnanda.org/workshops/ieeetps26/"
     },
     {
