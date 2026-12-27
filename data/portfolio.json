@@ -1018,15 +1018,15 @@
       "glance": "Google DevFest Chennai, IIT Madras"
     },
     {
-      "event": "AI Engineer New York",
+      "event": "AI Engineer · NYC edition",
       "date": "September 2026",
       "venue": "New York City",
-      "topic": "Stop building the 400th RAG: what the open-source clock taught me about speed and what to build instead.",
+      "topic": "Stop building the 400th RAG: what the open-source clock taught me about speed and what to build instead. AI Engineer is the conference and YouTube platform where AI engineers go for talks; this is the NYC 2026 edition.",
       "url": "https://www.youtube.com/watch?v=0JZy5AuuQzc&t=380s",
       "video_id": "0JZy5AuuQzc",
       "title": "I Spent Two Years Building the Median",
       "tense": "past",
-      "glance": "AIE NYC 2026"
+      "glance": "AI Engineer NYC 2026"
     },
     {
       "event": "AWS User Group DFW (Frisco)",
@@ -1358,7 +1358,7 @@
     },
     {
       "tag": "Speaker",
-      "text": "I spoke at AI Engineer New York: I Spent Two Years Building the Median.",
+      "text": "I spoke at AI Engineer, NYC edition 2026, the conference and YouTube platform for AI engineers: I Spent Two Years Building the Median.",
       "url": "https://www.youtube.com/watch?v=0JZy5AuuQzc&t=380s"
     },
     {
